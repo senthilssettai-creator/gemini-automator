@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Gemini Automator
+Exec=python3 /opt/gemini-automator-full/gui.py
+Terminal=false
+Type=Application
+Categories=Utility;

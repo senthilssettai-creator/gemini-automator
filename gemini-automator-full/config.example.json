@@ -1,0 +1,18 @@
+{
+    "input_backend": "auto",
+    "confirm_before_shell": true,
+    "auto_execute": false,
+    "whitelisted_shell_commands": [
+        "alacritty",
+        "kitty",
+        "gnome-terminal",
+        "waybarctl"
+    ],
+    "allowed_actions": [
+        "keypress",
+        "type",
+        "mouse_move",
+        "run_shell",
+        "open_url"
+    ]
+}

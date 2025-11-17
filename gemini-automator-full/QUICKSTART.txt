@@ -1,0 +1,6 @@
+Quickstart:
+1. Copy config.example.json to ~/.config/gemini-automator/config.json and edit endpoint (keep other settings).
+2. Install Python deps: pip install -r requirements.txt
+3. Run installer: sudo ./install.sh
+4. Launch from app menu or run: python3 /opt/gemini-automator-full/gui.py
+5. When installer runs, you'll be prompted to set a passphrase to encrypt your Gemini API key.

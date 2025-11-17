@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "type",
+      "args"
+    ],
+    "properties": {
+      "type": {
+        "type": "string",
+        "enum": [
+          "keypress",
+          "type",
+          "mouse_move",
+          "run_shell",
+          "open_url"
+        ]
+      },
+      "args": {
+        "type": "object"
+      }
+    },
+    "additionalProperties": false
+  }
+}
